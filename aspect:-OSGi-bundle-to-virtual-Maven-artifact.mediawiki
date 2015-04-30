@@ -1,3 +1,5 @@
+= Introduction =
+
 The Package Drone software should be able to create virtual Maven artifacts for OSGi bundles.
 
 This page should collect some information about this purpose.
@@ -5,3 +7,25 @@ This page should collect some information about this purpose.
 Use the upstream / mainline issue tracker for some general discussion: https://github.com/ctron/package-drone/issues/77
 
 This page should only be used for implementation / architecture notes.
+
+= First thoughts =
+
+Would like to create a new bundle that contains all stuff of that extension. If someone is using this bundle he should get a new channel aspect that adds all necessary logic.
+
+The aspect should create a virtual Maven artifact for every OSGi bundle in that channel.
+
+A first step would be to create a simple artifact so we could download the bundle using Maven.
+
+So, we need a group id, an artifact id and a version.
+
+* group id: Use a group id that is configured by the user
+* artifact id: Use the BSN
+* version: Use the bundle version
+
+= Questions =
+
+* Best practice for Package Drone to create a new bundle
+* How to start with a simple channel aspect stub
+* How could I iterate over all bundles (so OSGi bundles only) of a channel
+* How could I fetch the OSGi information of a bundle
+* How could I create a virtual pom file
