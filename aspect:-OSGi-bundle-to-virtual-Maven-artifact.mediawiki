@@ -1,0 +1,7 @@
+The Package Drone software should be able to create virtual Maven artifacts for OSGi bundles.
+
+This page should collect some information about this purpose.
+
+Use the upstream / mainline issue tracker for some general discussion: https://github.com/ctron/package-drone/issues/77
+
+This page should only be used for implementation / architecture notes.
