@@ -62,6 +62,7 @@ If you want to read something to learn: A good starting point to all of this cou
 * Create new class in the internal package
 ** Name: ''Aspect-Ref''ChannelAspectFactory
 ** Interfaces: ChannelAspectFactory - de.dentrassi.pm.aspect
+* Open Tab ''Services'' and add ''de.dentrassi.pm.aspect.ChannelAspectFactory'' to ''Provided Services''
 
 === OSGi information ===
 
