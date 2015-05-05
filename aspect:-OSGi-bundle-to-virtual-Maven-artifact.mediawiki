@@ -93,6 +93,7 @@ drone.aspect.version=1.0.0
 The version is the version of the metadata. If the meta data format of this aspect changes (e.g. extracted data is used in the UI and the extracted format changes), package drone will recognized the change and offer solutions for re-generating the meta data.
 
 
+
 Additionally an HTML file and/or plain text for a short description to the aspect:
 <pre>
 drone.aspect.description.file=/OSGI-INF/help.html
