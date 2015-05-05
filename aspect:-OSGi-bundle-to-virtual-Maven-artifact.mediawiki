@@ -63,7 +63,7 @@ https://github.com/ctron/package-drone/issues/77#issuecomment-97790151
 ** Name: ''Aspect-Ref''ChannelAspectFactory
 ** Interfaces: ChannelAspectFactory - de.dentrassi.pm.aspect
 
-==== OSGi information ====
+=== OSGi information ===
 
 * Create folder "OSGI-INF"
 * Right click on "OSGI-INF": New, Other..., Plug-in Development, Component Definition
@@ -74,18 +74,35 @@ https://github.com/ctron/package-drone/issues/77#issuecomment-97790151
 Let's create a file that contains the aspect properties:
 * Right click on "OSGI-INF": New, File
 * File name: aspect.properties
-* Set at least that properties
-<pre>
-drone.aspect.id=<id of aspect>
-drone.aspect.name=<label of aspect>
-drone.aspect.version=1.0.0
-</pre>
-:The version is the version of the metadata. If the meta data format of this aspect changes (e.g. extracted data is used in the UI and the extracted format changes), package drone will recognized the change and offer solutions for re-generating the meta data.
+* Finish
+* Fill content: See ``Aspect Properties``
 
 The DS should use our properties file:
 * Open the aspect.xml
 * Tab ''Overview'', Section ''Properties'', press Button ''Add File...''
 * Choose: ''package''/OSGI-INF/aspect.properties
+
+=== Aspect Properties ===
+
+Set at least the properties:
+<pre>
+drone.aspect.id=<id of aspect>
+drone.aspect.name=<label of aspect>
+drone.aspect.version=1.0.0
+</pre>
+The version is the version of the metadata. If the meta data format of this aspect changes (e.g. extracted data is used in the UI and the extracted format changes), package drone will recognized the change and offer solutions for re-generating the meta data.
+
+
+Additionally an HTML file and/or plain text for a short description to the aspect:
+<pre>
+drone.aspect.description.file=/OSGI-INF/help.html
+service.description=Plain text help
+</pre>
+Aspects can be assigned to a group (for grouping them in the UI):
+<pre>
+drone.aspect.group.id=<group id>
+</pre>
+The group has to be defined somewhere else by registering a service of de.dentrassi.pm.aspect.group.Group.
 
 == Aspect Web UI ==
 
