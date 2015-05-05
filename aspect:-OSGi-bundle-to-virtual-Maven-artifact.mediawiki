@@ -75,7 +75,7 @@ Let's create a file that contains the aspect properties:
 * Right click on "OSGI-INF": New, File
 * File name: aspect.properties
 * Finish
-* Fill content: See ``Aspect Properties``
+* Fill content: See ''Aspect Properties''
 
 The DS should use our properties file:
 * Open the aspect.xml
