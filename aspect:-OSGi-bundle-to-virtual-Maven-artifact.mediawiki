@@ -24,8 +24,6 @@ So, we need a group id, an artifact id and a version.
 
 = Questions =
 
-* Best practice for Package Drone to create a new bundle
-* How to start with a simple channel aspect stub
 * How could I iterate over all bundles (so OSGi bundles only) of a channel
 * How could I fetch the OSGi information of a bundle
 * How could I create a virtual pom file
@@ -33,6 +31,8 @@ So, we need a group id, an artifact id and a version.
 https://github.com/ctron/package-drone/issues/77#issuecomment-97790151
 
 = Create new aspect =
+
+If you want to read something to learn: A good starting point to all of this could be the ''Hasher'' aspect: ''HashAspectFactory'' in the bundle ''de.dentrassi.pm.aspect.common''.
 
 == Aspect logic ==
 
