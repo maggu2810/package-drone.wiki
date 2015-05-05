@@ -35,6 +35,9 @@ https://github.com/ctron/package-drone/issues/77#issuecomment-97790151
 = Create new aspect =
 
 == Aspect logic ==
+
+=== Create bundle ===
+
 * Setup IDE: https://github.com/ctron/package-drone/wiki/Development
 * File, New, Other..., Plug-in Development, Plug-in Project
 ** Project name: de.dentrassi.pm.aspect.''aspect-ref''
@@ -52,9 +55,43 @@ https://github.com/ctron/package-drone/issues/77#issuecomment-97790151
 *** Use no templates
 ** Finish
 
+=== Create Aspect DS ===
+
+* Open MANIFEST.MF and add ''de.dentrassi.pm.aspect'' to "Imported Packages"
+* Create new package: de.dentrassi.pm.aspect.''aspect-ref''.internal
+* Create new class in the internal package
+** Name: ''Aspect-Ref''ChannelAspectFactory
+** Interfaces: ChannelAspectFactory - de.dentrassi.pm.aspect
+
+==== OSGi information ====
+
+* Create folder "OSGI-INF"
+* Right click on "OSGI-INF": New, Other..., Plug-in Development, Component Definition
+* File name: aspect.xml
+* Class: The previously created class (''package''.''Aspect-Ref''ChannelAspectFactory)
+* Name: auto filled (''package'')
+
+Let's create a file that contains the aspect properties:
+* Right click on "OSGI-INF": New, File
+* File name: aspect.properties
+* Set at least that properties
+<pre>
+drone.aspect.id=<id of aspect>
+drone.aspect.name=<label of aspect>
+drone.aspect.version=1.0.0
+</pre>
+The version is the version of the metadata. If the meta data format of this aspect changes (e.g. extracted data is used in the UI and the extracted format changes), package drone will recognized the change and offer solutions for re-generating the meta data.
+
+The DS should use our properties file:
+* Open the aspect.xml
+* Tab ''Overview'', Section ''Properties'', press Button ''Add File...''
+* Choose: ''package''/OSGI-INF/aspect.properties
+
 == Aspect Web UI ==
 
-Same as above but:
+=== Create bundle ===
+
+Same as logic, but:
 * Project name: de.dentrassi.pm.aspect.''aspect-ref''.web
 * ID: de.dentrassi.pm.aspect.''aspect-ref''.web
 * Name: <...> Channel Aspect Web UI
