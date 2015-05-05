@@ -29,3 +29,32 @@ So, we need a group id, an artifact id and a version.
 * How could I iterate over all bundles (so OSGi bundles only) of a channel
 * How could I fetch the OSGi information of a bundle
 * How could I create a virtual pom file
+
+https://github.com/ctron/package-drone/issues/77#issuecomment-97790151
+
+= Create new aspect =
+
+== Aspect logic ==
+* Setup IDE: https://github.com/ctron/package-drone/wiki/Development
+* File, New, Other..., Plug-in Development, Plug-in Project
+** Project name: de.dentrassi.pm.aspect.<aspect-ref>
+** Target Platform: This plug-in is target to run with: an OSGi framework: Equinox
+** Next
+** Properties:
+*** ID: de.dentrassi.pm.aspect.<aspect-ref>
+*** Version: 1.0.0.qualifier
+*** Name: <...> Channel Aspect
+*** Vendor: ...
+*** Execution Environment: JavaSE-1.8
+** Options:
+*** Disable: Generate an activator, a Java class that controls the plug-in's life cycle
+** Next
+*** Use no templates
+** Finish
+
+== Aspect Web UI ==
+
+Same as above but:
+* Project name: de.dentrassi.pm.aspect.<aspect-ref>.web
+* ID: de.dentrassi.pm.aspect.<aspect-ref>.web
+* Name: <...> Channel Aspect Web UI
