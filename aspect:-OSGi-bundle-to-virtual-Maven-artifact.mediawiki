@@ -37,11 +37,11 @@ https://github.com/ctron/package-drone/issues/77#issuecomment-97790151
 == Aspect logic ==
 * Setup IDE: https://github.com/ctron/package-drone/wiki/Development
 * File, New, Other..., Plug-in Development, Plug-in Project
-** Project name: de.dentrassi.pm.aspect.<aspect-ref>
+** Project name: de.dentrassi.pm.aspect.''aspect-ref''
 ** Target Platform: This plug-in is target to run with: an OSGi framework: Equinox
 ** Next
 ** Properties:
-*** ID: de.dentrassi.pm.aspect.<aspect-ref>
+*** ID: de.dentrassi.pm.aspect.''aspect-ref''
 *** Version: 1.0.0.qualifier
 *** Name: <...> Channel Aspect
 *** Vendor: ...
@@ -55,6 +55,6 @@ https://github.com/ctron/package-drone/issues/77#issuecomment-97790151
 == Aspect Web UI ==
 
 Same as above but:
-* Project name: de.dentrassi.pm.aspect.<aspect-ref>.web
-* ID: de.dentrassi.pm.aspect.<aspect-ref>.web
+* Project name: de.dentrassi.pm.aspect.''aspect-ref''.web
+* ID: de.dentrassi.pm.aspect.''aspect-ref''.web
 * Name: <...> Channel Aspect Web UI
